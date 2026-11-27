@@ -1,0 +1,18 @@
+{
+  "project": "lean",
+  "config": "lean/config.json",
+  "challenge": "reference/Challenge.lean",
+  "challenge_sha256": "395d312873e30222ec5d337023f4bd8ce002cbfcc040bfbbec4f77fbcb4ca5da",
+  "locked_definition_sha256": "c66a79e5a17c9d485be53389b129d26ec285bb744368790a4be914c91f202916",
+  "targets": [
+    "T01_Main"
+  ],
+  "approved_declarations": [
+    "hilbert16_power_lower_bound"
+  ],
+  "allow_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

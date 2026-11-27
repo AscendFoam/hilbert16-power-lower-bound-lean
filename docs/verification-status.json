@@ -1,0 +1,61 @@
+{
+  "snapshot_time": "2026-11-27T13:28:36+09:00",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_match": "Byte-identical to lean/ and verification/source-manifest.json",
+  "full_clean_build": {
+    "completed_at": "2026-11-27T12:24:40+09:00",
+    "modules_compiled": 2022,
+    "modules_total": 2022,
+    "derivative_chunks_compiled": 732,
+    "derivative_chunks_total": 732,
+    "derivative_row_assemblies_compiled": 183,
+    "derivative_row_assemblies_total": 183,
+    "build_errors": 0
+  },
+  "public_theorem_axiom_audit": {
+    "passed": true,
+    "completed_at": "2026-11-27T12:24:44+09:00",
+    "main_theorem": "hilbert16_power_lower_bound : Hilbert16Target.MainClaim",
+    "checked_declarations": [
+      "hilbert16_power_lower_bound",
+      "Hilbert16.Paper.finite_witnesses",
+      "Hilbert16.root_certification",
+      "Hilbert16.Certificate.certificate_checks",
+      "Hilbert16.Certificate.finite_acceptance",
+      "Hilbert16.Certificate.bracket_value_separation",
+      "Hilbert16.Certificate.derivative_endpoint_arithmetic_certificate"
+    ],
+    "axioms_used": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_declarations_axiom_audit": {
+    "passed": true,
+    "completed_at": "2026-11-27T12:27:34+09:00",
+    "declarations_audited": 54237,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "lexical_source_scan": {
+    "files_checked": 2023,
+    "sensitive_tokens_found": 0
+  },
+  "exact_integer_certificate_replay": {
+    "passed": true,
+    "summary": "Independent pure-Python exact integer interval verification passed on both witnesses, each certifying at least 367 distinct simple real roots."
+  },
+  "frozen_target_sha256": {
+    "reference/Challenge.lean.txt": "395d312873e30222ec5d337023f4bd8ce002cbfcc040bfbbec4f77fbcb4ca5da",
+    "lean/Hilbert16/Target.lean": "c66a79e5a17c9d485be53389b129d26ec285bb744368790a4be914c91f202916"
+  },
+  "external_comparator_replay": {
+    "completed": false,
+    "note": "External single-threaded Comparator text-export was aborted after 26 minutes (~0.5 GB exported for 3.5/183 value rows); full Lean 4 kernel build and per-declaration axiom audit succeeded."
+  }
+}

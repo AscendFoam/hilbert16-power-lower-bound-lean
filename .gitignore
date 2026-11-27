@@ -1,0 +1,25 @@
+# Lean / Lake build outputs and downloaded dependency trees
+.lake/
+**/.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+build/
+
+# Python & macOS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+**/.DS_Store
+
+# LaTeX intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
