@@ -3,7 +3,8 @@
 Lean 4 / Mathlib formalization and exact integer certificates accompanying the paper:
 
 > **A power lower bound for the Hilbert numbers of planar polynomial vector fields**  
-> Jihao Liu, Chaoyang Qin, and Xiaoming Sun
+> Jihao Liu, Chaoyang Qin, and Xiaoming Sun  
+> Preprint: [arXiv:2611.37789](https://arxiv.org/abs/2611.37789) (`math.DS`, `math.CA`)
 
 ---
 
@@ -103,10 +104,13 @@ The authors thank Ruochuan Liu for his constant support and encouragement. The w
 
 ```bibtex
 @misc{LiuQinSun2026Hilbert16,
-  author       = {Jihao Liu and Chaoyang Qin and Xiaoming Sun},
-  title        = {A power lower bound for the Hilbert numbers of planar polynomial vector fields},
-  year         = {2026},
-  howpublished = {Preprint; Lean 4 formalization at \url{https://github.com/AscendFoam/hilbert16-power-lower-bound-lean}}
+  author        = {Jihao Liu and Chaoyang Qin and Xiaoming Sun},
+  title         = {A power lower bound for the Hilbert numbers of planar polynomial vector fields},
+  year          = {2026},
+  eprint        = {2611.37789},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.DS},
+  url           = {https://arxiv.org/abs/2611.37789}
 }
 ```
 
